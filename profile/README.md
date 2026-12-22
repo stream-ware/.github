@@ -25,7 +25,7 @@ Streaming, edge and media automation projects.
 | [movatest](https://stream-ware.github.io/movatest/) | Movatest | Python |
 | [movaweb](https://stream-ware.github.io/movaweb/) | Movaweb | — |
 | [movax](https://stream-ware.github.io/movax/) | Movax | — |
-| [pay-streamware-pl](https://stream-ware.github.io/pay-streamware-pl/) | Project in the organization ecosystem. | PHP |
+| [pay-streamware-pl](https://stream-ware.github.io/pay-streamware-pl/) | Pay Streamware Pl | PHP |
 | [prezentacja](https://stream-ware.github.io/prezentacja/) | Prezentacja | JavaScript |
 | [RTSPtoWebRTC](https://stream-ware.github.io/RTSPtoWebRTC/) | Rtsptowebrtc | JavaScript |
 | [scratch](https://stream-ware.github.io/scratch/) | Scratch | Python |
@@ -40,4 +40,4 @@ Streaming, edge and media automation projects.
 - **Łącznie projektów**: 18
 - **Strony projektów**: `https://stream-ware.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2026-12-21_
+_Ostatnia aktualizacja: 2026-12-22_
