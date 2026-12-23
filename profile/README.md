@@ -17,9 +17,9 @@ Streaming, edge and media automation projects.
 | [appchat](https://stream-ware.github.io/appchat/) | Appchat | Python |
 | [docs](https://stream-ware.github.io/docs/) | Docs | — |
 | [edge](https://stream-ware.github.io/edge/) | Edge | Python |
-| [edpm](https://stream-ware.github.io/edpm/) | EDPM Lite - Edge Data Processing and Monitoring framework for IoT and Industrial Applications | Python |
+| [edpm](https://stream-ware.github.io/edpm/) | Edpm | Python |
 | [edpmt](https://stream-ware.github.io/edpmt/) | Edpmt | Python |
-| [mova](https://stream-ware.github.io/mova/) | Core communication layer for frontend, backend, IoT and LLM integration | Python |
+| [mova](https://stream-ware.github.io/mova/) | Mova | Python |
 | [movacloud](https://stream-ware.github.io/movacloud/) | Movacloud | — |
 | [movasmart](https://stream-ware.github.io/movasmart/) | Movasmart | — |
 | [movatest](https://stream-ware.github.io/movatest/) | Movatest | Python |
@@ -29,7 +29,7 @@ Streaming, edge and media automation projects.
 | [prezentacja](https://stream-ware.github.io/prezentacja/) | Prezentacja | JavaScript |
 | [RTSPtoWebRTC](https://stream-ware.github.io/RTSPtoWebRTC/) | Rtsptowebrtc | JavaScript |
 | [scratch](https://stream-ware.github.io/scratch/) | Scratch | Python |
-| [streamware](https://stream-ware.github.io/streamware/) | Modern Python stream processing framework inspired by Apache Camel | Python |
+| [streamware](https://stream-ware.github.io/streamware/) | Streamware | Python |
 | [streamware.pl](https://stream-ware.github.io/streamware.pl/) | Streamware.Pl | — |
 | [v4l2rtspserver](https://stream-ware.github.io/v4l2rtspserver/) | V4L2Rtspserver | C++ |
 
