@@ -40,4 +40,4 @@ Streaming, edge and media automation projects.
 - **Łącznie projektów**: 18
 - **Strony projektów**: `https://stream-ware.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2026-12-25_
+_Ostatnia aktualizacja: 2026-12-26_
